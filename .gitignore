@@ -1,0 +1,28 @@
+# Environment secrets
+.env
+
+# Python virtual environments
+.venv/
+venv/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Pytest cache
+.pytest_cache/
+
+# Local database
+data/*.db
+data/*.sqlite
+data/*.sqlite3
+
+# Uploaded user files
+data/uploads/*
+
+# IDE files
+.vscode/
+.idea/
+
+# Operating system files
+.DS_Store
